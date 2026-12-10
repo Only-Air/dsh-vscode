@@ -29,7 +29,7 @@ New-Item -ItemType Junction -Path "$profile\node_modules\@local\dsh-vscode" -Tar
 ```json
 {
   "dependencies": {
-    "@local/dsh-vscode": "link:C:/Users/<你>/.dsh/bundles/dsh-vscode"
+    "@local/dsh-vscode": "link:C:/Users/你的用户名/.dsh/bundles/dsh-vscode"
   },
   "dsh": {
     "profile": {
